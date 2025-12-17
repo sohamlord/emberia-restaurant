@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Explore our diverse menu of gourmet dishes, from morning breakfast to late night specials.">
+    <title>Menu - EMBERIA</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600;700&family=Kaushan+Script&display=swap"
+        rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">EMBERIA</a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html" class="active">Menu</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Menu Header -->
+    <section class="hero" style="min-height: 50vh; margin-top: 70px;">
+        <div class="hero-content" style="grid-template-columns: 1fr; text-align: center;">
+            <div class="hero-text">
+                <h1>Our Menu</h1>
+                <p>Delicious meals from sunrise to midnight - Fresh, flavorful, and made with love</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Morning Specials (6 AM - 11 AM) -->
+    <section class="section" style="background: linear-gradient(180deg, #0A1612, #0D3B2E);">
+        <div class="section-header">
+            <h2 class="section-title">🌅 Morning Specials</h2>
+            <p class="section-subtitle">Start your day right with our breakfast favorites (6:00 AM - 11:00 AM)</p>
+        </div>
+        <div class="menu-grid">
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=400&h=300&fit=crop"
+                    alt="Fluffy Pancakes" class="menu-card-image">
+                <div class="menu-card-content">
+                    <h3 class="menu-card-title">Fluffy Pancakes Stack</h3>
+                    <p class="menu-card-description">Three fluffy pancakes with maple syrup, fresh berries, whipped
+                        cream, and crispy bacon</p>
+                    <p class="menu-card-price">$12.99</p>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?w=400&h=300&fit=crop"
+                    alt="Avocado Toast" class="menu-card-image">
+                <div class="menu-card-content">
+                    <h3 class="menu-card-title">Avocado Toast Deluxe</h3>
+                    <p class="menu-card-description">Smashed avocado on sourdough with poached eggs, cherry tomatoes,
+                        and microgreens</p>
+                    <p class="menu-card-price">$14.99</p>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1626700051175-6818013e1d4f?w=400&h=300&fit=crop"
+                    alt="Breakfast Burrito" class="menu-card-image">
+                <div class="menu-card-content">
+                    <h3 class="menu-card-title">Breakfast Burrito</h3>
+                    <p class="menu-card-description">Scrambled eggs, chorizo, cheese, peppers, and salsa wrapped in a
+                        warm tortilla</p>
+                    <p class="menu-card-price">$11.99</p>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1511690656952-34342bb7c2f2?w=400&h=300&fit=crop"
+                    alt="French Toast" class="menu-card-image">
+                <div class="menu-card-content">
+                    <h3 class="menu-card-title">Brioche French Toast</h3>
+                    <p class="menu-card-description">Thick-cut brioche bread with cinnamon, vanilla, fresh fruit, and
+                        powdered sugar</p>
+                    <p class="menu-card-price">$13.99</p>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1608039829572-78524f79c4c7?w=400&h=300&fit=crop"
+                    alt="Eggs Benedict" class="menu-card-image">
+                <div class="menu-card-content">
+                    <h3 class="menu-card-title">Classic Eggs Benedict</h3>
+                    <p class="menu-card-description">Poached eggs on English muffin with Canadian bacon and hollandaise
+                        sauce</p>
+                    <p class="menu-card-price">$15.99</p>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1590301157890-4810ed352733?w=400&h=300&fit=crop"
+                    alt="Acai Bowl" class="menu-card-image">
+                <div class="menu-card-content">
+                    <h3 class="menu-card-title">Tropical Acai Bowl</h3>
+                    <p class="menu-card-description">Acai blend topped with granola, coconut, banana, and honey</p>
+                    <p class="menu-card-price">$13.99</p>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1619096252214-ef06c45683e3?w=400&h=300&fit=crop"
+                    alt="Breakfast Sandwich" class="menu-card-image">
+                <div class="menu-card-content">
+                    <h3 class="menu-card-title">Breakfast Croissant</h3>
+                    <p class="menu-card-description">Buttery croissant with scrambled eggs, bacon, and melted cheese</p>
+                    <p class="menu-card-price">$10.99</p>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1484723091739-30a097e8f929?w=400&h=300&fit=crop"
+                    alt="Omelette" class="menu-card-image">
+                <div class="menu-card-content">
+                    <h3 class="menu-card-title">Mediterranean Omelette</h3>
+                    <p class="menu-card-description">Three-egg omelette with feta, spinach, tomatoes, and olives</p>
+                    <p class="menu-card-price">$14.99</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lunch Specials (11 AM - 4 PM) -->
+    <section class="section" style="background: var(--dark-green);">
+        <div class="section-header">
+            <h2 class="section-title">☀️ Lunch Specials</h2>
+            <p class="section-subtitle">Satisfying midday meals to fuel your afternoon (11:00 AM - 4:00 PM)</p>
+        </div>
+        <div class="menu-grid">
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400&h=300&fit=crop"
+                    alt="Gourmet Burger" class="menu-card-image">
+                <div class="menu-card-content">
+                    <h3 class="menu-card-title">Classic Gourmet Burger</h3>
+                    <p class="menu-card-description">Angus beef patty, aged cheddar, caramelized onions, lettuce,
+                        tomato, and secret sauce</p>
+                    <p class="menu-card-price">$16.99</p>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400&h=300&fit=crop"
+                    alt="Caesar Salad" class="menu-card-image">
+                <div class="menu-card-content">
+                    <h3 class="menu-card-title">Grilled Chicken Caesar</h3>
+                    <p class="menu-card-description">Crispy romaine, grilled chicken, parmesan, croutons, and creamy
+                        caesar dressing</p>
+                    <p class="menu-card-price">$15.99</p>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=400&h=300&fit=crop"
+                    alt="Pasta Carbonara" class="menu-card-image">
+                <div class="menu-card-content">
+                    <h3 class="menu-card-title">Creamy Carbonara</h3>
+                    <p class="menu-card-description">Fresh fettuccine with crispy pancetta, egg yolk, parmesan, and
+                        black pepper</p>
+                    <p class="menu-card-price">$17.99</p>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1623341214825-9f4f963727da?w=400&h=300&fit=crop"
+                    alt="Club Sandwich" class="menu-card-image">
+                <div class="menu-card-content">
+                    <h3 class="menu-card-title">Triple Decker Club</h3>
+                    <p class="menu-card-description">Turkey, bacon, lettuce, tomato, and mayo on toasted bread with
+                        fries</p>
+                    <p class="menu-card-price">$14.99</p>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=400&h=300&fit=crop"
+                    alt="Ramen Bowl" class="menu-card-image">
+                <div class="menu-card-content">
+                    <h3 class="menu-card-title">Spicy Miso Ramen</h3>
+                    <p class="menu-card-description">Rich miso broth with noodles, pork belly, soft egg, and green
+                        onions</p>
+                    <p class="menu-card-price">$16.99</p>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400&h=300&fit=crop"
+                    alt="Poke Bowl" class="menu-card-image">
+                <div class="menu-card-content">
+                    <h3 class="menu-card-title">Ahi Tuna Poke Bowl</h3>
+                    <p class="menu-card-description">Fresh tuna, rice, edamame, cucumber, avocado, and sesame dressing
+                    </p>
+                    <p class="menu-card-price">$18.99</p>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1618040996337-56904b7850b9?w=400&h=300&fit=crop"
+                    alt="Quesadilla" class="menu-card-image">
+                <div class="menu-card-content">
+                    <h3 class="menu-card-title">Chicken Quesadilla</h3>
+                    <p class="menu-card-description">Grilled chicken, cheese, peppers, and onions with salsa and sour
+                        cream</p>
+                    <p class="menu-card-price">$13.99</p>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1509722747041-616f39b57569?w=400&h=300&fit=crop"
+                    alt="Panini" class="menu-card-image">
+                <div class="menu-card-content">
+                    <h3 class="menu-card-title">Italian Panini</h3>
+                    <p class="menu-card-description">Pressed sandwich with prosciutto, mozzarella, tomato, and pesto</p>
+                    <p class="menu-card-price">$14.99</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Indian Specials (All Day) -->
+    <section class="section" style="background: linear-gradient(180deg, var(--deep-teal), var(--dark-green));">
+        <div class="section-header">
+            <h2 class="section-title">🌶️ Indian Specials</h2>
+            <p class="section-subtitle">Authentic Indian flavors with a modern twist (Available All Day)</p>
+        </div>
+        <div class="menu-grid">
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=400&h=300&fit=crop"
+                    alt="Butter Chicken" class="menu-card-image">
+                <div class="menu-card-content">
+                    <h3 class="menu-card-title">Butter Chicken</h3>
+                    <p class="menu-card-description">Tender chicken in creamy tomato sauce with aromatic spices and naan
+                        bread</p>
+                    <p class="menu-card-price">$19.99</p>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=400&h=300&fit=crop"
+                    alt="Biryani" class="menu-card-image">
+                <div class="menu-card-content">
+                    <h3 class="menu-card-title">Hyderabadi Biryani</h3>
+                    <p class="menu-card-description">Fragrant basmati rice layered with spiced chicken, saffron, and
+                        fried onions</p>
+                    <p class="menu-card-price">$21.99</p>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=400&h=300&fit=crop"
+                    alt="Tandoori Chicken" class="menu-card-image">
+                <div class="menu-card-content">
+                    <h3 class="menu-card-title">Tandoori Chicken</h3>
+                    <p class="menu-card-description">Clay oven-roasted chicken marinated in yogurt and spices with mint
+                        chutney</p>
+                    <p class="menu-card-price">$20.99</p>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1645177628172-a94c1f96e6db?w=400&h=300&fit=crop"
+                    alt="Palak Paneer" class="menu-card-image">
+                <div class="menu-card-content">
+                    <h3 class="menu-card-title">Palak Paneer</h3>
+                    <p class="menu-card-description">Cottage cheese cubes in creamy spinach gravy with garlic naan</p>
+                    <p class="menu-card-price">$17.99</p>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1668236543090-82eba5ee5976?w=400&h=300&fit=crop"
+                    alt="Masala Dosa" class="menu-card-image">
+                <div class="menu-card-content">
+                    <h3 class="menu-card-title">Masala Dosa</h3>
+                    <p class="menu-card-description">Crispy rice crepe filled with spiced potatoes, served with sambar
+                        and chutney</p>
+                    <p class="menu-card-price">$15.99</p>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=400&h=300&fit=crop"
+                    alt="Lamb Rogan Josh" class="menu-card-image">
+                <div class="menu-card-content">
+                    <h3 class="menu-card-title">Lamb Rogan Josh</h3>
+                    <p class="menu-card-description">Tender lamb in aromatic Kashmiri curry with basmati rice</p>
+                    <p class="menu-card-price">$24.99</p>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=400&h=300&fit=crop"
+                    alt="Samosa" class="menu-card-image">
+                <div class="menu-card-content">
+                    <h3 class="menu-card-title">Samosa Platter</h3>
+                    <p class="menu-card-description">Crispy pastries filled with spiced potatoes and peas with tamarind
+                        chutney</p>
+                    <p class="menu-card-price">$9.99</p>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=400&h=300&fit=crop"
+                    alt="Chicken Tikka Masala" class="menu-card-image">
+                <div class="menu-card-content">
+                    <h3 class="menu-card-title">Chicken Tikka Masala</h3>
+                    <p class="menu-card-description">Grilled chicken chunks in rich tomato cream sauce with butter naan
+                    </p>
+                    <p class="menu-card-price">$20.99</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Evening Specials (4 PM - 9 PM) -->
+    <section class="section" style="background: var(--bg-dark);">
+        <div class="section-header">
+            <h2 class="section-title">🌆 Evening Specials</h2>
+            <p class="section-subtitle">Hearty dinner options for a perfect evening (4:00 PM - 9:00 PM)</p>
+        </div>
+        <div class="menu-grid">
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=400&h=300&fit=crop"
+                    alt="Margherita Pizza" class="menu-card-image">
+                <div class="menu-card-content">
+                    <h3 class="menu-card-title">Wood-Fired Margherita</h3>
+                    <p class="menu-card-description">Fresh mozzarella, San Marzano tomatoes, basil, and extra virgin
+                        olive oil</p>
+                    <p class="menu-card-price">$18.99</p>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=400&h=300&fit=crop"
+                    alt="Fish and Chips" class="menu-card-image">
+                <div class="menu-card-content">
+                    <h3 class="menu-card-title">Beer Battered Fish & Chips</h3>
+                    <p class="menu-card-description">Crispy cod fillet with hand-cut fries, mushy peas, and tartar sauce
+                    </p>
+                    <p class="menu-card-price">$19.99</p>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1485921325833-c519f76c4927?w=400&h=300&fit=crop"
+                    alt="Grilled Salmon" class="menu-card-image">
+                <div class="menu-card-content">
+                    <h3 class="menu-card-title">Herb Crusted Salmon</h3>
+                    <p class="menu-card-description">Atlantic salmon with lemon butter, roasted vegetables, and garlic
+                        mashed potatoes</p>
+                    <p class="menu-card-price">$26.99</p>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?w=400&h=300&fit=crop"
+                    alt="Thai Curry" class="menu-card-image">
+                <div class="menu-card-content">
+                    <h3 class="menu-card-title">Thai Green Curry</h3>
+                    <p class="menu-card-description">Aromatic curry with coconut milk, vegetables, chicken, and jasmine
+                        rice</p>
+                    <p class="menu-card-price">$20.99</p>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?w=400&h=300&fit=crop"
+                    alt="BBQ Ribs" class="menu-card-image">
+                <div class="menu-card-content">
+                    <h3 class="menu-card-title">Smoky BBQ Ribs</h3>
+                    <p class="menu-card-description">Fall-off-the-bone pork ribs with house BBQ sauce, coleslaw, and
+                        cornbread</p>
+                    <p class="menu-card-price">$27.99</p>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1574894709920-11b28e7367e3?w=400&h=300&fit=crop"
+                    alt="Lasagna" class="menu-card-image">
+                <div class="menu-card-content">
+                    <h3 class="menu-card-title">Classic Lasagna</h3>
+                    <p class="menu-card-description">Layers of pasta, beef ragu, bechamel, and melted cheese with garlic
+                        bread</p>
+                    <p class="menu-card-price">$21.99</p>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1534080564583-6be75777b70a?w=400&h=300&fit=crop"
+                    alt="Paella" class="menu-card-image">
+                <div class="menu-card-content">
+                    <h3 class="menu-card-title">Seafood Paella</h3>
+                    <p class="menu-card-description">Spanish rice dish with shrimp, mussels, calamari, and saffron</p>
+                    <p class="menu-card-price">$28.99</p>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1632778149955-e80f8ceca2e8?w=400&h=300&fit=crop"
+                    alt="Chicken Parmesan" class="menu-card-image">
+                <div class="menu-card-content">
+                    <h3 class="menu-card-title">Chicken Parmesan</h3>
+                    <p class="menu-card-description">Breaded chicken breast with marinara, mozzarella, and spaghetti</p>
+                    <p class="menu-card-price">$22.99</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Night Specials (9 PM - 12 AM) -->
+    <section class="section" style="background: linear-gradient(180deg, var(--deep-teal), #0A1612);">
+        <div class="section-header">
+            <h2 class="section-title">🌙 Night Specials</h2>
+            <p class="section-subtitle">Premium late-night dining experiences (9:00 PM - 12:00 AM)</p>
+        </div>
+        <div class="menu-grid">
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1558030006-450675393462?w=400&h=300&fit=crop"
+                    alt="Ribeye Steak" class="menu-card-image">
+                <div class="menu-card-content">
+                    <h3 class="menu-card-title">Prime Ribeye Steak</h3>
+                    <p class="menu-card-description">12oz USDA Prime ribeye with garlic butter, truffle mashed potatoes,
+                        and asparagus</p>
+                    <p class="menu-card-price">$42.99</p>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1633237308525-cd587cf71926?w=400&h=300&fit=crop"
+                    alt="Lobster Tail" class="menu-card-image">
+                <div class="menu-card-content">
+                    <h3 class="menu-card-title">Butter Poached Lobster</h3>
+                    <p class="menu-card-description">Maine lobster tail with drawn butter, lemon, and seasonal
+                        vegetables</p>
+                    <p class="menu-card-price">$48.99</p>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=400&h=300&fit=crop"
+                    alt="Lamb Chops" class="menu-card-image">
+                <div class="menu-card-content">
+                    <h3 class="menu-card-title">Rosemary Lamb Chops</h3>
+                    <p class="menu-card-description">Herb-crusted lamb chops with red wine reduction, roasted potatoes,
+                        and mint jelly</p>
+                    <p class="menu-card-price">$38.99</p>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1625944525533-473f1a3d54e7?w=400&h=300&fit=crop"
+                    alt="Surf and Turf" class="menu-card-image">
+                <div class="menu-card-content">
+                    <h3 class="menu-card-title">Surf & Turf Combo</h3>
+                    <p class="menu-card-description">Filet mignon and lobster tail with béarnaise sauce and grilled
+                        vegetables</p>
+                    <p class="menu-card-price">$54.99</p>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1603360946369-dc9bb6258143?w=400&h=300&fit=crop"
+                    alt="Wagyu Beef" class="menu-card-image">
+                <div class="menu-card-content">
+                    <h3 class="menu-card-title">Wagyu Beef Tenderloin</h3>
+                    <p class="menu-card-description">8oz Japanese A5 Wagyu with foie gras butter and seasonal vegetables
+                    </p>
+                    <p class="menu-card-price">$89.99</p>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1432139555190-58524dae6a55?w=400&h=300&fit=crop"
+                    alt="Duck Confit" class="menu-card-image">
+                <div class="menu-card-content">
+                    <h3 class="menu-card-title">Duck Confit</h3>
+                    <p class="menu-card-description">Slow-cooked duck leg with orange glaze, wild rice, and roasted root
+                        vegetables</p>
+                    <p class="menu-card-price">$36.99</p>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=400&h=300&fit=crop"
+                    alt="Chilean Sea Bass" class="menu-card-image">
+                <div class="menu-card-content">
+                    <h3 class="menu-card-title">Chilean Sea Bass</h3>
+                    <p class="menu-card-description">Pan-seared sea bass with miso glaze, bok choy, and jasmine rice</p>
+                    <p class="menu-card-price">$44.99</p>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=400&h=300&fit=crop"
+                    alt="Veal Osso Buco" class="menu-card-image">
+                <div class="menu-card-content">
+                    <h3 class="menu-card-title">Veal Osso Buco</h3>
+                    <p class="menu-card-description">Braised veal shank with saffron risotto and gremolata</p>
+                    <p class="menu-card-price">$46.99</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Desserts (All Day) -->
+    <section class="section" style="background: var(--dark-green);">
+        <div class="section-header">
+            <h2 class="section-title">🍰 Desserts</h2>
+            <p class="section-subtitle">Sweet endings available all day long</p>
+        </div>
+        <div class="menu-grid">
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1624353365286-3f8d62daad51?w=400&h=300&fit=crop"
+                    alt="Chocolate Lava Cake" class="menu-card-image">
+                <div class="menu-card-content">
+                    <h3 class="menu-card-title">Molten Lava Cake</h3>
+                    <p class="menu-card-description">Warm chocolate cake with molten center, vanilla ice cream, and
+                        berry compote</p>
+                    <p class="menu-card-price">$10.99</p>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=400&h=300&fit=crop"
+                    alt="Tiramisu" class="menu-card-image">
+                <div class="menu-card-content">
+                    <h3 class="menu-card-title">Classic Tiramisu</h3>
+                    <p class="menu-card-description">Layers of espresso-soaked ladyfingers and mascarpone cream dusted
+                        with cocoa</p>
+                    <p class="menu-card-price">$9.99</p>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=400&h=300&fit=crop"
+                    alt="Cheesecake" class="menu-card-image">
+                <div class="menu-card-content">
+                    <h3 class="menu-card-title">New York Cheesecake</h3>
+                    <p class="menu-card-description">Creamy cheesecake with graham cracker crust and fresh strawberry
+                        topping</p>
+                    <p class="menu-card-price">$8.99</p>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1470124182917-cc6e71b22ecc?w=400&h=300&fit=crop"
+                    alt="Creme Brulee" class="menu-card-image">
+                <div class="menu-card-content">
+                    <h3 class="menu-card-title">Crème Brûlée</h3>
+                    <p class="menu-card-description">Vanilla custard with caramelized sugar crust and fresh berries</p>
+                    <p class="menu-card-price">$9.99</p>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1515037893149-de7f840978e2?w=400&h=300&fit=crop"
+                    alt="Brownie Sundae" class="menu-card-image">
+                <div class="menu-card-content">
+                    <h3 class="menu-card-title">Brownie Sundae</h3>
+                    <p class="menu-card-description">Warm fudge brownie with vanilla ice cream, hot fudge, and whipped
+                        cream</p>
+                    <p class="menu-card-price">$10.99</p>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=400&h=300&fit=crop"
+                    alt="Panna Cotta" class="menu-card-image">
+                <div class="menu-card-content">
+                    <h3 class="menu-card-title">Raspberry Panna Cotta</h3>
+                    <p class="menu-card-description">Silky Italian cream dessert with raspberry coulis and mint</p>
+                    <p class="menu-card-price">$8.99</p>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400&h=300&fit=crop"
+                    alt="Apple Pie" class="menu-card-image">
+                <div class="menu-card-content">
+                    <h3 class="menu-card-title">Classic Apple Pie</h3>
+                    <p class="menu-card-description">Homemade apple pie with cinnamon, served warm with vanilla ice
+                        cream</p>
+                    <p class="menu-card-price">$9.99</p>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?w=400&h=300&fit=crop"
+                    alt="Gelato" class="menu-card-image">
+                <div class="menu-card-content">
+                    <h3 class="menu-card-title">Artisan Gelato Trio</h3>
+                    <p class="menu-card-description">Three scoops of handcrafted Italian gelato with fresh berries and
+                        wafer</p>
+                    <p class="menu-card-price">$8.99</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>EMBERIA</h3>
+                <p>Where fire meets flavor since 2010. Every dish is crafted with passion and served with excellence.
+                </p>
+                <div class="social-links">
+                    <a href="#" title="Facebook">📘</a>
+                    <a href="#" title="Instagram">📷</a>
+                    <a href="#" title="Twitter">🐦</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <p><a href="index.html">Home</a></p>
+                <p><a href="menu.html">Menu</a></p>
+                <p><a href="about.html">About Us</a></p>
+                <p><a href="gallery.html">Gallery</a></p>
+                <p><a href="contact.html">Contact</a></p>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <p>📍 456 Ember Avenue, Flame District, FD 54321</p>
+                <p>📞 (555) 123-4567</p>
+                <p>✉️ hello@emberia.com</p>
+                <p>🕐 Open 24/7 for your convenience</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 EMBERIA. All rights reserved. | Designed with ❤️</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Delicious gourmet food delivered to your doorstep. Explore our menu of exquisite dishes.">
+    <title>EMBERIA - Home</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600;700&family=Kaushan+Script&display=swap"
+        rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">EMBERIA</a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>Taste the Extraordinary</h1>
+                <p>Experience culinary excellence with our handcrafted dishes made from the finest ingredients. Every
+                    bite tells a story of passion and perfection.</p>
+                <div class="cta-buttons">
+                    <button class="btn btn-primary" onclick="window.location.href='menu.html'">Explore Menu</button>
+                    <button class="btn btn-secondary" onclick="window.location.href='contact.html'">Order Now</button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="floating-food">
+                    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600&h=600&fit=crop"
+                        alt="Delicious Food"
+                        style="border-radius: 20px; box-shadow: 0 20px 60px rgba(255, 184, 0, 0.3);">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Dishes Section -->
+    <section class="section" style="background: linear-gradient(180deg, var(--bg-dark), var(--deep-teal));">
+        <div class="section-header">
+            <h2 class="section-title">Our Signature Dishes</h2>
+            <p class="section-subtitle">Discover our most loved creations, crafted with passion and served with love</p>
+        </div>
+        <div class="menu-grid">
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400&h=300&fit=crop"
+                    alt="Gourmet Burger" class="menu-card-image">
+                <div class="menu-card-content">
+                    <h3 class="menu-card-title">Gourmet Burger</h3>
+                    <p class="menu-card-description">Juicy beef patty with caramelized onions, aged cheddar, and our
+                        secret sauce</p>
+                    <p class="menu-card-price">$18.99</p>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=400&h=300&fit=crop"
+                    alt="Truffle Pasta" class="menu-card-image">
+                <div class="menu-card-content">
+                    <h3 class="menu-card-title">Truffle Pasta</h3>
+                    <p class="menu-card-description">Fresh fettuccine with black truffle, parmesan, and wild mushrooms
+                    </p>
+                    <p class="menu-card-price">$24.99</p>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1579584425555-c3ce17fd4351?w=400&h=300&fit=crop"
+                    alt="Dragon Roll" class="menu-card-image">
+                <div class="menu-card-content">
+                    <h3 class="menu-card-title">Dragon Roll</h3>
+                    <p class="menu-card-description">Premium sushi roll with eel, avocado, and cucumber topped with
+                        tobiko</p>
+                    <p class="menu-card-price">$22.99</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="section" style="background: var(--dark-green);">
+        <div class="section-header">
+            <h2 class="section-title">Why Choose Us</h2>
+            <p class="section-subtitle">We're committed to delivering excellence in every aspect</p>
+        </div>
+        <div class="menu-grid">
+            <div class="menu-card">
+                <div class="menu-card-content" style="text-align: center; padding: 3rem 2rem;">
+                    <div style="font-size: 4rem; margin-bottom: 1rem;">🌟</div>
+                    <h3 class="menu-card-title">Premium Quality</h3>
+                    <p class="menu-card-description">Only the finest, freshest ingredients make it to your plate</p>
+                </div>
+            </div>
+            <div class="menu-card">
+                <div class="menu-card-content" style="text-align: center; padding: 3rem 2rem;">
+                    <div style="font-size: 4rem; margin-bottom: 1rem;">👨‍🍳</div>
+                    <h3 class="menu-card-title">Expert Chefs</h3>
+                    <p class="menu-card-description">Award-winning culinary masters with decades of experience</p>
+                </div>
+            </div>
+            <div class="menu-card">
+                <div class="menu-card-content" style="text-align: center; padding: 3rem 2rem;">
+                    <div style="font-size: 4rem; margin-bottom: 1rem;">🚀</div>
+                    <h3 class="menu-card-title">Fast Delivery</h3>
+                    <p class="menu-card-description">Hot, fresh food delivered to your door in 30 minutes or less</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>EMBERIA</h3>
+                <p>Where fire meets flavor since 2010. Every dish is crafted with passion and served with excellence.</p>
+                <div class="social-links">
+                    <a href="#" title="Facebook">📘</a>
+                    <a href="#" title="Instagram">📷</a>
+                    <a href="#" title="Twitter">🐦</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <p><a href="index.html">Home</a></p>
+                <p><a href="menu.html">Menu</a></p>
+                <p><a href="about.html">About Us</a></p>
+                <p><a href="gallery.html">Gallery</a></p>
+                <p><a href="contact.html">Contact</a></p>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <p>📍 456 Ember Avenue, Flame District, FD 54321</p>
+                <p>📞 (555) 123-4567</p>
+                <p>✉️ hello@emberia.com</p>
+                <p>🕐 Mon-Sun: 11:00 AM - 11:00 PM</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 EMBERIA. All rights reserved. | Designed with ❤️</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+
+</html>

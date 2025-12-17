@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Get in touch with us for reservations, catering, or any inquiries.">
+    <title>Contact Us - EMBERIA</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600;700&family=Kaushan+Script&display=swap"
+        rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">EMBERIA</a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contact Header -->
+    <section class="hero" style="min-height: 50vh; margin-top: 70px;">
+        <div class="hero-content" style="grid-template-columns: 1fr; text-align: center;">
+            <div class="hero-text">
+                <h1>Get In Touch</h1>
+                <p>We'd love to hear from you. Reach out for reservations, catering, or just to say hello!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section class="section" style="background: var(--bg-dark);">
+        <div class="contact-container">
+            <h2 class="section-title" style="text-align: center; margin-bottom: 3rem;">Send Us a Message</h2>
+            <form id="contactForm">
+                <div class="form-group">
+                    <label for="name">Full Name *</label>
+                    <input type="text" id="name" name="name" required placeholder="John Doe">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" required placeholder="john@example.com">
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" placeholder="(555) 123-4567">
+                </div>
+                <div class="form-group">
+                    <label for="subject">Subject *</label>
+                    <input type="text" id="subject" name="subject" required placeholder="Reservation Inquiry">
+                </div>
+                <div class="form-group">
+                    <label for="message">Message *</label>
+                    <textarea id="message" name="message" required
+                        placeholder="Tell us how we can help you..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Send
+                    Message</button>
+            </form>
+            <div id="formMessage" style="margin-top: 2rem; text-align: center; font-size: 1.2rem; display: none;"></div>
+        </div>
+    </section>
+
+    <!-- Contact Info Section -->
+    <section class="section" style="background: linear-gradient(180deg, var(--deep-teal), var(--dark-green));">
+        <div class="section-header">
+            <h2 class="section-title">Visit Us</h2>
+            <p class="section-subtitle">Find us at our location or reach out through any of these channels</p>
+        </div>
+        <div class="menu-grid">
+            <div class="menu-card">
+                <div class="menu-card-content" style="text-align: center; padding: 3rem 2rem;">
+                    <div style="font-size: 4rem; margin-bottom: 1rem;">📍</div>
+                    <h3 class="menu-card-title">Location</h3>
+                    <p class="menu-card-description">123 Gourmet Street<br>Food City, FC 12345<br>United States</p>
+                </div>
+            </div>
+            <div class="menu-card">
+                <div class="menu-card-content" style="text-align: center; padding: 3rem 2rem;">
+                    <div style="font-size: 4rem; margin-bottom: 1rem;">📞</div>
+                    <h3 class="menu-card-title">Phone</h3>
+                    <p class="menu-card-description">Main: (555) 123-4567<br>Catering: (555) 123-4568<br>Mon-Sun: 11AM -
+                        11PM</p>
+                </div>
+            </div>
+            <div class="menu-card">
+                <div class="menu-card-content" style="text-align: center; padding: 3rem 2rem;">
+                    <div style="font-size: 4rem; margin-bottom: 1rem;">✉️</div>
+                    <h3 class="menu-card-title">Email</h3>
+                    <p class="menu-card-description">General: hello@emberia.com<br>Catering:
+                        catering@gourmetdelights.com<br>We reply within 24 hours</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>EMBERIA</h3>
+                <p>Where fire meets flavor since 2010. Every dish is crafted with passion and served with excellence.</p>
+                <div class="social-links">
+                    <a href="#" title="Facebook">📘</a>
+                    <a href="#" title="Instagram">📷</a>
+                    <a href="#" title="Twitter">🐦</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <p><a href="index.html">Home</a></p>
+                <p><a href="menu.html">Menu</a></p>
+                <p><a href="about.html">About Us</a></p>
+                <p><a href="gallery.html">Gallery</a></p>
+                <p><a href="contact.html">Contact</a></p>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <p>📍 456 Ember Avenue, Flame District, FD 54321</p>
+                <p>📞 (555) 123-4567</p>
+                <p>✉️ hello@emberia.com</p>
+                <p>🕐 Mon-Sun: 11:00 AM - 11:00 PM</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 EMBERIA. All rights reserved. | Designed with ❤️</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+
+</html>
